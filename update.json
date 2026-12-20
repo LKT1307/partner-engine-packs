@@ -1,0 +1,13 @@
+﻿{
+  "app": {
+    "versionCode": 234,
+    "versionName": "2.34",
+    "url": "https://dl.powrlay.com/app-2.34.apk",
+    "notes": "封測版本 2.34：兌換序號、商店（即將推出）、更新檢查"
+  },
+  "voicePack": {
+    "version": "v1",
+    "url": "https://github.com/LKT1307/partner-engine-packs/releases/download/v1/voice_packs.zip",
+    "notes": "喚醒詞＋語音辨識模型包"
+  }
+}

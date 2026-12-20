@@ -1,9 +1,9 @@
-﻿{
+{
   "app": {
-    "versionCode": 235,
-    "versionName": "2.35",
-    "url": "https://dl.powrlay.com/app-2.35.apk",
-    "notes": "App 內自動更新、語音資料包查詢更新、兌換序號、商店（即將推出）"
+    "versionCode": 237,
+    "versionName": "2.37",
+    "url": "https://dl.powrlay.com/app-2.37.apk",
+    "notes": "新增：語音分頁可一鍵下載免費離線語音模型（aishell3／chaowen／MeloTTS）；已移除測試素材與測試活動"
   },
   "voicePack": {
     "version": "v1",

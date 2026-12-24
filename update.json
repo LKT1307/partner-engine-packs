@@ -3,6 +3,7 @@
     "versionCode": 238,
     "versionName": "2.38",
     "url": "https://dl.powrlay.com/app-2.38.apk",
+    "sha256": "83a72467ab0620c792764e00922d8d0cb0a26ed4cec7d47bb0959e7a150614ef",
     "notes": "技能分頁（螢幕翻譯、動手工具）改由伺服器驗證授權碼；一般聊天維持免費"
   },
   "voicePack": {
